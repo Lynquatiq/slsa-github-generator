@@ -12,7 +12,7 @@
     "markdown-toc": "1.2.0",
     "markdownlint-cli": "0.44.0",
     "prettier": "3.4.2",
-    "renovate": "39.140.3",
+    "renovate": "43.92.1",
     "sigstore": "2.3.1"
   }
 }
